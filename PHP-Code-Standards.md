@@ -60,6 +60,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
       ...
     }
   ?>
+```
 
 * When closing control structures the PHP block should be at the same tab delineation as the block in which the control structure was opened.
 * PHP Blocks should never be stacked back to back.
