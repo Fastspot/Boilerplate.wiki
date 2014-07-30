@@ -8,6 +8,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 
 * When opening a PHP block use short tags. `<? ?>`
 * For any multi-line PHP block place PHP code on the next line after opening the tag with one hard tab over (this is equivalent to four spaces).
+* If more than one statement is being made, do not place them on the same line. 
 
 ##### Do:
 ```
@@ -16,8 +17,6 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
   echo 'this';
 ?>
 ```
-
-* If more than one statement is being made, do not place them on the same line. 
 
 ##### Do Not:
 ```
