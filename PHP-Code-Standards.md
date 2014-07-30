@@ -189,7 +189,7 @@ Generally, you may use either " or ' to delineate the beginning and end of a str
 
 Code should never throw a warning or error. Notices are acceptable, however should be avoided through techniques like variable checking. If code does throw notices ensure that they are not being logged.
 
-##￼SQL Statements
+## SQL Statements
 
 In any SQL statement, all SQL-language should be all-caps. Column and alias names should be lower case.
 
