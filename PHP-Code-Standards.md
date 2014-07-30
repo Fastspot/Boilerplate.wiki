@@ -173,6 +173,7 @@ Functions should be written as follows:
 
 Functions should be called as follows:
 
+```
 <?
    my_function("parameter");
 ?>
