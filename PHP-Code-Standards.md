@@ -129,7 +129,7 @@ When opening a control structure in a PHP block, the following formatting should
 
 ## Alternative Syntax
 
-Usage of the (http://www.php.net/manual/en/control-structures.alternative-syntax.php)[Alternative Syntax] should be avoided. 
+Usage of the [Alternative Syntax](http://www.php.net/manual/en/control-structures.alternative-syntax.php) should be avoided. 
 
 ## Special Control Structures
 
