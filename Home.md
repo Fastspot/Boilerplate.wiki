@@ -1,1 +1,1 @@
-Welcome to the Boilerplate wiki!
+[PHP Code Standards](https://github.com/Fastspot/Boilerplate/wiki/PHP-Code-Standards)
