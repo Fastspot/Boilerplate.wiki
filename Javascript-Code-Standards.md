@@ -352,7 +352,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
     var superPower = new SuperPower();
     ```
 
-  - Always use the `var` keyword when declaring variables.
+  - Always use the `var` keyword when declaring variables. You can either use a new `var` keyword or comma separate variables under a single `var` keyword. 
 
     ```javascript
     // good
@@ -594,7 +594,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
 ## Blocks
 
-  - Use braces with **all** blocks.
+  - Use braces with **all** blocks. Lines after the opening brace should be indented once. The closing brace should match the indentation of the beginning of the block. 
 
     ```javascript
     // bad
@@ -611,6 +611,11 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
     // bad
     function() { return false; }
+    
+    // bad
+    function() { 
+    		return false; 
+    	}
 
     // good
     function() {
@@ -995,7 +1000,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
     }
     ```
 
-  - Use camelCase when naming objects, functions, and instances
+  - Use camelCase when naming objects, functions, and instances.
 
     ```javascript
     // bad
@@ -1014,7 +1019,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
     });
     ```
 
-  - Use PascalCase when naming constructors or classes
+  - Use PascalCase when naming constructors / classes / modules.
 
     ```javascript
     // bad
@@ -1039,12 +1044,14 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
   - Use a leading underscore `_` when naming private or locally scoped properties
 
     ```javascript
-    // bad
-    var __firstName__ = 'Panda';
-    var firstName_ = 'Panda';
-
-    // good
-    var _firstName = 'Panda';
+    function get() {
+    	// bad
+    	var __firstName__ = 'Panda';
+    	var firstName_ = 'Panda';
+	
+	    // good
+	    var _firstName = 'Panda';
+    }
     ```
 
 **[⬆ back to top](#table-of-contents)**
@@ -1068,24 +1075,16 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
   - When attaching data payloads to events (whether DOM events or something more proprietary like Backbone events), pass a hash instead of a raw value. This allows a subsequent contributor to add more data to the event payload without finding and updating every handler for the event. For example, instead of:
 
-    ```js
+    ```javascript
     // bad
     $(this).trigger('listingUpdated', listing.id);
-
-    ...
 
     $(this).on('listingUpdated', function(e, listingId) {
       // do something with listingId
     });
-    ```
-
-    prefer:
-
-    ```js
+    
     // good
     $(this).trigger('listingUpdated', { listingId : listing.id });
-
-    ...
 
     $(this).on('listingUpdated', function(e, data) {
       // do something with data.listingId
@@ -1104,14 +1103,17 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
 ## jQuery
 
-  - Prefix jQuery object variables with a `$`.
+  - Prefix jQuery object variables with a `$` followed by the standard variable naming conventions outlined above. 
 
     ```javascript
     // bad
     var sidebar = $('.sidebar');
 
-    // good
-    var $sidebar = $('.sidebar');
+    // good - global
+    var $Sidebar = $('.sidebar');
+    
+    // good - local
+    var $_sidebar = $('.sidebar');
     ```
 
   - Cache jQuery lookups.
@@ -1121,8 +1123,6 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
     function setSidebar() {
       $('.sidebar').hide();
 
-      // ...stuff...
-
       $('.sidebar').css({
         'background-color': 'pink'
       });
@@ -1130,12 +1130,11 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
     // good
     function setSidebar() {
-      var $sidebar = $('.sidebar');
-      $sidebar.hide();
+      var $_sidebar = $('.sidebar');
+      
+      $_sidebar.hide();
 
-      // ...stuff...
-
-      $sidebar.css({
+      $_sidebar.css({
         'background-color': 'pink'
       });
     }
