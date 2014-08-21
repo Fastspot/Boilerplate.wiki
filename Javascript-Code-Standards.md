@@ -1057,20 +1057,6 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 **[⬆ back to top](#table-of-contents)**
 
 
-## Accessors
-
-  - Accessor functions for properties are not required. 'Nuff said.
-
-**[⬆ back to top](#table-of-contents)**
-
-
-## Constructors
-
-  - WIP
-
-**[⬆ back to top](#table-of-contents)**
-
-
 ## Events
 
   - When attaching data payloads to events (whether DOM events or something more proprietary like Backbone events), pass a hash instead of a raw value. This allows a subsequent contributor to add more data to the event payload without finding and updating every handler for the event. For example, instead of:
@@ -1095,8 +1081,69 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
 
 ## Modules
+	
+	- There are a few patterns you should follow when writing independent modules: Singleton, Factory or Plugin. The Singleton pattern should be used when you are positive only one instance will ever exist. The Plugin or Factory method are acceptable when the code needs to be reusable.
+	
+	- Singleton Pattern
+	```javascript
+	var Module = (function($, window) {
+		var foo = "bar";
+	
+		function init() {
+			console.log("new action", this);
+		}
+	
+		return {
+			init: init
+		};
+	})(jQuery, window);
+	```
+	
+	- Plugin Pattern
+	```javascript
+	;(function ($, window) {
+		var options = {},
+			pub = {};
+	
+		function _init(opts) {
+			opts = $.extend({}, options, opts);
+			return $(this);
+		}
+	
+		$.fn.plugin = function(method) {
+			if (pub[method]) {
+				return pub[method].apply(this, Array.prototype.slice.call(arguments, 1));
+			} else if (typeof method === 'object' || !method) {
+				return _init.apply(this, arguments);
+			}
+			return this;
+		};
+	})(jQuery, window);
+	```
+	
+	- Factory Pattern
+	```javascript
+	var Module = function Module(element) {
+		return (function($,element) {
+			var foo = "bar";
+	
+			function init() {
+				console.log("new action", this);
+			}
+	
+			return {
+				init: init
+			};
+		})(jQuery,element);
+	};
+	```
 
- - WIP
+**[⬆ back to top](#table-of-contents)**
+
+
+## Accessors
+
+  - Accessor functions for properties are not required. 'Nuff said.
 
 **[⬆ back to top](#table-of-contents)**
 
