@@ -1081,10 +1081,10 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
 
 ## Modules
+
+  - There are a few patterns you should follow when writing independent modules: Singleton, Factory or Plugin. The Singleton pattern should be used when you are positive only one instance will ever exist. The Plugin or Factory method are acceptable when the code needs to be reusable.
 	
-	- There are a few patterns you should follow when writing independent modules: Singleton, Factory or Plugin. The Singleton pattern should be used when you are positive only one instance will ever exist. The Plugin or Factory method are acceptable when the code needs to be reusable.
-	
-	- Singleton Pattern
+  - Singleton Pattern
 	```javascript
 	var Module = (function($, window) {
 		var foo = "bar";
@@ -1099,7 +1099,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 	})(jQuery, window);
 	```
 	
-	- Plugin Pattern
+  - Plugin Pattern
 	```javascript
 	;(function ($, window) {
 		var options = {},
@@ -1121,7 +1121,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 	})(jQuery, window);
 	```
 	
-	- Factory Pattern
+  - Factory Pattern
 	```javascript
 	var Module = function Module(element) {
 		return (function($,element) {
