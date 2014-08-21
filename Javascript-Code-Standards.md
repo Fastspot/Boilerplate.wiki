@@ -25,7 +25,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
   1. [Events](#events)
   1. [Modules](#modules)
   1. [jQuery](#jquery)
-  1. [Acknowledgment & License](#license)
+  1. [Acknowledgment & License](#acknowledgment--license)
 
 ## Types
 
