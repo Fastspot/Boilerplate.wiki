@@ -32,11 +32,11 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
 - **Primitives**: When you access a primitive type you work directly on its value
 
-+ `string`
-+ `number`
-+ `boolean`
-+ `null`
-+ `undefined`
+  + `string`
+  + `number`
+  + `boolean`
+  + `null`
+  + `undefined`
 
 	```javascript
 	var foo = 1,
@@ -48,9 +48,9 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 	```
 - **Complex**: When you access a complex type you work on a reference to its value
 
-+ `object`
-+ `array`
-+ `function`
+  + `object`
+  + `array`
+  + `function`
 
 	```javascript
 	var foo = [1, 2],
