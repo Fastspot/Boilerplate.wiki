@@ -46,6 +46,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 
 	console.log(foo, bar); // => 1, 9
 	```
+	
 - **Complex**: When you access a complex type you work on a reference to its value
 
   + `object`
