@@ -371,7 +371,7 @@ These are the general guidelines to follow when writing Javascript at Fastspot. 
 	
 - Always declare each variable on a newline.
 
-```javascript
+	```javascript
 	// bad
 	var length, dragonball, items = getItems(), goSportsTeam = true;
 	
