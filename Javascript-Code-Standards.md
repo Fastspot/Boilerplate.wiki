@@ -1122,7 +1122,7 @@ var Module = function Module(element) {
 
 ## Acknowledgment & License
 
-Based heavily on the [Airbnb Javascript Style Guid)[https://github.com/airbnb/javascript].
+Based heavily on the [Airbnb Javascript Style Guide](https://github.com/airbnb/javascript).
 
 (The MIT License)
 
