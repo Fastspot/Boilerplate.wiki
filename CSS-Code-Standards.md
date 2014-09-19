@@ -198,7 +198,6 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	}
 	
 	// bad
-	
 	.container {
 		...
 		
@@ -216,7 +215,6 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	}
 	
 	// good
-	
 	.container {
 		...
 		
