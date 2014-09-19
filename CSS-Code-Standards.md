@@ -18,6 +18,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 - Property-value pairs should be on their own line, with one tab of indentation and an ending semicolon. 
 - The closing curly brace should use the same level of indentation as the opening selector.
 
+
 	```
 	// bad
 	.one, .two, .three {
@@ -44,6 +45,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 - Class selectors should always be used.
 - Sibling, child, decedent and unqualified attribute selectors should be used only when absolutely necessary. 
 - ID, element and overqualified selectors should never be used.
+
 
 	```
 	// bad
@@ -74,7 +76,9 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	}
 	```
 	
+	
 - Always use lower case characters combined with underscores when naming classes. Do not use dashes, camel case or pascal case.
+
 
 	```
 	// bad
@@ -105,6 +109,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 - Do not pad parentheses with spaces.
 - Do not use !important unless absolutely necessary.
 
+
 	```
 	// bad 
 	.box {
@@ -125,6 +130,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	}
 	```
 	
+	
 - Only group specific properties. All others should be ordered alphabetically. 
 - Property groups should appear in a specific order:
 
@@ -132,6 +138,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 1. Dimensions
 1. Positioning
 1. Everything else
+
 
 	```
 	// bad
@@ -174,6 +181,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 
 - Always use OOCSS naming conventions. Selectors should remain as shallow as possible. 
 - Only nest selectors when using a parent selector to extend the namespace. There should only be one level of parent selector depth to avoid confusion over the generated selector.
+
 
 	```
 	// bad
@@ -230,7 +238,9 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	}
 	```
 
+
 - Always nest media queries. This is easier to maintain as a document grows. 
+
 
 	```
 	// bad
