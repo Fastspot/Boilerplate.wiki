@@ -128,10 +128,10 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 - Only group specific properties. All others should be ordered alphabetically. 
 - Property groups should appear in a specific order:
 
-	1. LESS mixins
-	1. Dimensions
-	1. Positioning
-	1. Everything else
+1. LESS mixins
+1. Dimensions
+1. Positioning
+1. Everything else
 
 	```
 	// bad
