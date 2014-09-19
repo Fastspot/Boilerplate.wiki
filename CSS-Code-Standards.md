@@ -124,6 +124,48 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 		transition: color 0.5s, opacity 0.5s;
 	}
 	```
+	
+- Only group specific properties. All others should be ordered alphabetically. 
+- Property groups should appear in a specific order:
+
+	1. LESS mixins
+	1. Dimensions
+	1. Positioning
+	1. Everything else
+
+	```
+	// bad
+	.container {
+		bottom: 0;
+		color: red;
+		.proxima_nova();
+		font-weight: 700;
+		height: 100%;
+		left: 0;
+		position: absolute;
+		right: 0;
+		top: 0;
+		width: 100%;
+	}
+	
+	// good 
+	.container {
+		.proxima_nova();
+		
+		width: 100%;
+		height: 100%;
+		
+		position: absolute;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		
+		color: red;
+		font-weight: 700;
+	}
+	```
+
 
 **[⬆ back to top](#table-of-contents)**
 
@@ -188,7 +230,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	}
 	```
 
-- Always nest media queries. This is easier to maintain as a document grow in length and complexity. 
+- Always nest media queries. This is easier to maintain as a document grows. 
 
 	```
 	// bad
