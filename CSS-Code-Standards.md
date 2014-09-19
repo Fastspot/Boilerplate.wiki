@@ -130,8 +130,8 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 
 ## LESS
 
-- Always used OOCSS naming conventions. Selectors should remain as shallow as possible. 
-- Only nest selectors when using a parent selector to extend the namespace.
+- Always use OOCSS naming conventions. Selectors should remain as shallow as possible. 
+- Only nest selectors when using a parent selector to extend the namespace. There should only be one level of parent selector depth to avoid confusion over the generated selector.
 
 	```
 	// bad
@@ -142,6 +142,24 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 			}
 			
 			.subtitle {
+				...
+			}
+		}
+	}
+	
+	// bad
+	
+	.container {
+		...
+		
+		&_header {
+			...
+			
+			&_title {
+				...
+			}
+			
+			&_subtitle {
 				...
 			}
 		}
@@ -169,7 +187,8 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 		}
 	}
 	```
-- Always groups media queries. 
+
+- Always nest media queries. This is easier to maintain as a document grow in length and complexity. 
 
 	```
 	// bad
