@@ -2,6 +2,7 @@
 
 - [PHP Code Standards](https://github.com/Fastspot/Boilerplate/wiki/PHP-Code-Standards)
 - [Javascript Code Standards](https://github.com/Fastspot/Boilerplate/wiki/Javascript-Code-Standards)
+- [CSS Code Standards](https://github.com/Fastspot/Boilerplate/wiki/CSS-Code-Standards)
 
 ***
 
