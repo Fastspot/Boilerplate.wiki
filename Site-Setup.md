@@ -58,8 +58,6 @@ site/node_modules
 .DS_Store
 ```
 
-Get what you need from the Fastspot Boilerplate repository (https://github.com/Fastspot/Boilerplate)
-
 ## Getting Grunt working
 Start here: http://gruntjs.com/getting-started
 Basics:
@@ -83,6 +81,9 @@ npm install grunt
 exit
 ```
 
+Get what you need from the Fastspot Boilerplate repository (https://github.com/Fastspot/Boilerplate)
+This will include a `GruntFile.js` and `package.json`
+You'll update settings inside of `package.json`
 
 ## Setting up your local copy
 
