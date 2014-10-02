@@ -58,6 +58,41 @@ site/node_modules
 .DS_Store
 ```
 
+## Setting up your local copy
+
+Create an empty directory.
+Clone your repository into that directory:
+```
+git clone https://github.com/Fastspot/{New-Site}.git .
+cd bigtree
+git submodule init
+git submodule update
+```
+
+If you want a different branch than master for BigTree
+```
+git checkout 4.2-devel
+```
+
+Create local environment file and link to environment.php
+Example for a dev site
+```
+cd custom
+touch environment.local.php
+ln -s environment.local.php environment.php
+```
+
+Check and make sure you've got the following that may be ignored by .gitignore:
+
+* cache (`chmod 777`)
+* core (`ln -s bigtree/core core`)
+
+If you're having additional issues, try adding the following to site/index.php to show errors. Be sure to remove once you've figured things out.
+```
+error_reporting(E_ALL);
+ini_set('display_errors', '1');
+```
+
 ## Getting Grunt working
 Start here: http://gruntjs.com/getting-started
 Basics:
@@ -108,39 +143,4 @@ If on Rogue, use a super user and include `--allow-root` on end of command
 su
   Password: {password}
 bower install Roller --allow-root
-```
-
-## Setting up your local copy
-
-Create an empty directory.
-Clone your repository into that directory:
-```
-git clone https://github.com/Fastspot/{New-Site}.git .
-cd bigtree
-git submodule init
-git submodule update
-```
-
-If you want a different branch than master for BigTree
-```
-git checkout 4.2-devel
-```
-
-Create local environment file and link to environment.php
-Example for a dev site
-```
-cd custom
-touch environment.local.php
-ln -s environment.local.php environment.php
-```
-
-Check and make sure you've got the following that may be ignored by .gitignore:
-
-* cache (`chmod 777`)
-* core (`ln -s bigtree/core core`)
-
-If you're having additional issues, try adding the following to site/index.php to show errors. Be sure to remove once you've figured things out.
-```
-error_reporting(E_ALL);
-ini_set('display_errors', '1');
 ```
