@@ -73,10 +73,10 @@ cd {new-site}
 npm install grunt
 ```
 
-If you're doing this on Rogue for your dev site, user a super user (password: za):
+If you're doing this on Rogue for your dev site, user a super user:
 ```
 su
-  Password: (enter password)
+  Password: {password}
 npm install grunt
 exit
 ```
@@ -84,6 +84,31 @@ exit
 Get what you need from the Fastspot Boilerplate repository (https://github.com/Fastspot/Boilerplate)
 This will include a `GruntFile.js` and `package.json`
 You'll update settings inside of `package.json`
+
+## Getting Bower working
+Install Bower if you haven't
+```
+npm install bower
+```
+
+Create a `.bowerrc` file inside of `site` and insert this:
+```
+{
+    "directory": "components"
+}
+```
+
+Install packages from inside `site` directory
+```
+bower install Roller
+```
+
+If on Rogue, use a super user and include `--allow-root` on end of command
+```
+su
+  Password: {password}
+bower install Roller --allow-root
+```
 
 ## Setting up your local copy
 
