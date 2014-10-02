@@ -11,7 +11,7 @@ cd new-site
 git clone https://github.com/bigtreecms/BigTree-CMS.git bigtree
 ```
 
-Move install.php, bigtree.sql into root directory
+Move install.php, bigtree.sql into root directory 
 Create link to core from root directory
 ```
 ln -s bigtree/core core
@@ -20,7 +20,7 @@ Go to http://dev.fastspot.com/clients/{new-site}/install.php
 
 Fill out the information with the database you created, choose Advanced Routing (in most cases)
 
-Create a new repository on Fastspot's GitHub
+Create a new repository on Fastspot's GitHub 
 Init a new git repo
 ```
 git init
@@ -31,7 +31,7 @@ cd bigtree
 git submodule init
 ```
 
-Create different environment files and link to environment.php
+Create different environment files and link to environment.php 
 Example for a dev site
 ```
 cd custom
@@ -45,7 +45,7 @@ If you want a different branch than master for BigTree
 git checkout 4.2-devel
 ```
 
-Set your .gitignore file up
+Set your .gitignore file up 
 Example:
 ```
 cache/*
@@ -60,7 +60,7 @@ site/node_modules
 
 ## Setting up your local copy
 
-Create an empty directory.
+Create an empty directory. 
 Clone your repository into that directory:
 ```
 git clone https://github.com/Fastspot/{New-Site}.git .
@@ -74,7 +74,7 @@ If you want a different branch than master for BigTree
 git checkout 4.2-devel
 ```
 
-Create local environment file and link to environment.php
+Create local environment file and link to environment.php 
 Example for a dev site
 ```
 cd custom
@@ -94,10 +94,10 @@ ini_set('display_errors', '1');
 ```
 
 ## Getting Grunt working
-Start here: http://gruntjs.com/getting-started
+Start here: http://gruntjs.com/getting-started 
 Basics:
 
-Install NPM
+Install NPM 
 Install Grunt command line 
 ```
 npm install -g grunt-cli
