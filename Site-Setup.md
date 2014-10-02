@@ -6,8 +6,8 @@ Create a new database (use 'utf-8' encoding) on Rogue
 
 Create a new directory in `httpdocs/clients/` on Rogue
 ```
-mkdir new-site
-cd new-site
+mkdir {new-site}
+cd {new-site}
 git clone https://github.com/bigtreecms/BigTree-CMS.git bigtree
 ```
 
