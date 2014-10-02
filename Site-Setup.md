@@ -58,6 +58,32 @@ site/node_modules
 .DS_Store
 ```
 
+Get what you need from the Fastspot Boilerplate repository (https://github.com/Fastspot/Boilerplate)
+
+## Getting Grunt working
+Start here: http://gruntjs.com/getting-started
+Basics:
+
+Install NPM
+Install Grunt command line 
+```
+npm install -g grunt-cli
+```
+Go to directory
+```
+cd {new-site}
+npm install grunt
+```
+
+If you're doing this on Rogue for your dev site, user a super user (password: za):
+```
+su
+  Password: (enter password)
+npm install grunt
+exit
+```
+
+
 ## Setting up your local copy
 
 Create an empty directory.
