@@ -51,7 +51,6 @@ Example:
 cache/*
 core
 custom/environment.php
-custom/environment-local.php
 site/files
 site/node_cache
 site/node_modules
@@ -72,14 +71,6 @@ git submodule update
 If you want a different branch than master for BigTree
 ```
 git checkout 4.2-devel
-```
-
-Create local environment file and link to environment.php 
-Example for a dev site
-```
-cd custom
-touch environment.local.php
-ln -s environment.local.php environment.php
 ```
 
 Check and make sure you've got the following that may be ignored by .gitignore:
