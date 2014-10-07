@@ -16,7 +16,7 @@ Create link to core from root directory
 ```
 ln -s bigtree/core core
 ```
-Go to http://dev.fastspot.com/clients/{new-site}/install.php
+Run the installer
 
 Fill out the information with the database you created, choose Advanced Routing (in most cases)
 
@@ -29,15 +29,6 @@ git commit -m 'message'
 git remote add origin https://github.com/Fastspot/{New-Site}.git
 cd bigtree
 git submodule init
-```
-
-Create different environment files and link to environment.php 
-Example for a dev site
-```
-cd custom
-touch environment.dev.php
-touch environment.live.php
-ln -s environment.dev.php environment.php
 ```
 
 If you want a different branch than master for BigTree
