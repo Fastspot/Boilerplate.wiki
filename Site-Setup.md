@@ -105,7 +105,7 @@ You'll update settings inside of `package.json`
 ## Getting Bower working
 Install Bower if you haven't
 ```
-npm install bower
+npm install bower -g
 ```
 
 Create a `.bowerrc` file inside of `site` and insert this:
