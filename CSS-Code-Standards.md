@@ -153,6 +153,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 		right: 0;
 		top: 0;
 		width: 100%;
+		z-index: 1;
 	}
 	
 	// good 
@@ -167,6 +168,7 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 		right: 0;
 		bottom: 0;
 		left: 0;
+		z-index: 1;
 		
 		color: red;
 		font-weight: 700;
