@@ -6,13 +6,13 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 
 ## PHP Blocks
 
-* When opening a PHP block use short tags. `<? ?>`
+* When opening a PHP block use full tags. `<?php ?>`
 * For any multi-line PHP block place PHP code on the next line after opening the tag with one hard tab over (this is equivalent to four spaces).
 * If more than one statement is being made, do not place them on the same line. 
 
 ##### Do:
 ```
-<?
+<?php
   command(); 
   echo 'this';
 ?>
@@ -20,7 +20,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 
 ##### Do Not:
 ```
-<? echo "hello"; echo "goodbye"; ?>
+<?php echo "hello"; echo "goodbye"; ?>
 ```
 
 * When echoing a single variable in a block of HTML
@@ -32,12 +32,12 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 <?=$variable?>
 ```
 ```
-<? command(); ?>
+<?php command(); ?>
 ```
 ```
-<? if ($this == “that”) { ?>
+<?php if ($this == “that”) { ?>
    ...
-<? } ?>
+<?php } ?>
 ```
 
 * Always open a PHP block at the current tab depth of the HTML. If you just opened a tag and you’re placing a PHP block on the next line it should be tabbed over.
@@ -45,7 +45,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 ##### Do:
 ```
 <p>
-  <?
+  <?php
     command();
   ?>
 </p>
@@ -55,7 +55,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 
 ##### Do:
 ```
-  <?
+  <?php
     if ($this == “that”) {
       ...
     }
@@ -67,7 +67,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 
 ##### Do:
 ```
-<?
+<?php
   command();
   command();
   include “whatever.php”;
@@ -76,29 +76,40 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 
 ##### Do Not:
 ``` 
-<? command(); ?>
-<? command(); ?>
-<? include “whatever.php”; ?>
+<?php command(); ?>
+<?php command(); ?>
+<?php include “whatever.php”; ?>
 ```
 
 ## Variables
 
-* When including a variable inside a PHP string, exit the quotations to echo the variable 
+* When including a variable inside a PHP string, exit the quotations to echo array based variables. Simple strings and numeric values can stay inside quotes. Do not use {$variable["test"]} formatting.
 
 ##### Do:
 ```
-<?="Testing " . $variable; ?>
+<?php
+    echo "Testing $variable";
+?>
 ```
 ```
-<?="Testing " . $variable["element"]; ?>
+<?php
+    echo Testing ".$variable["element"];
+?>
 ```
+
+#### Do Not:
+```
+<?php
+    echo "Test {$variable["element"]}";
+?>
+````
 
 ## Control Structures
 
 When opening a control structure in a PHP block, the following formatting should be used:
 
 ```
-<?
+<?php
   if ($this == “that”) {
     command(); 
   } else {
@@ -164,7 +175,7 @@ $instance = new ClassName($parameter);
 Functions should be written as follows:
 
 ```
-<?
+<?php
   function my_function($parameter, $optional_parameter = null) {
     command(); 
   }
@@ -174,7 +185,7 @@ Functions should be written as follows:
 Functions should be called as follows:
 
 ```
-<?
+<?php
    my_function("parameter");
 ?>
 ```
