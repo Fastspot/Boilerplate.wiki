@@ -49,7 +49,7 @@ Classes for current page - `.current-menu-item`, `.current-menu-parent`, `.curre
 </ul>
 ```
 
-### Breadcrumb
+### Breadcrumbs
 
 ```
 <ul id="menu-main-navigation-1" class="menu">
