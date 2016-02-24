@@ -64,3 +64,37 @@ Classes for current page - `.current-menu-item`, `.current-menu-parent`, `.curre
 	</li>
 </ul>
 ```
+
+## Pagination
+
+```
+<ul class="page-numbers">
+	<li>
+		<a class="prev page-numbers" href="#">Previous</a>
+	</li>
+	<li>
+		<a class="page-numbers" href="#">1</a>
+	</li>
+	<li>
+		<span class="page-numbers dots">…</span>
+	</li>
+	<li>
+		<a class="page-numbers" href="#">4</a>
+	</li>
+	<li>
+		<a class="page-numbers" href="#">5</a>
+	</li>
+	<li>
+		<span class="page-numbers current">6</span>
+	</li>
+	<li>
+		<a class="page-numbers" href="#">7</a>
+	</li>
+	<li>
+		<a class="page-numbers" href="#">8</a>
+	</li>
+	<li>
+		<a class="next page-numbers" href="#">Next</a>
+	</li>
+</ul>
+```
