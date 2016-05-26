@@ -285,3 +285,82 @@ These are the general guidelines to follow when writing CSS at Fastspot. You may
 	```
 
 **[⬆ back to top](#table-of-contents)**
+
+
+
+Notes from Front End meeting:
+
+.[component_name] <div/article/section>
+
+.[component_name]_figure <figure>
+.[component_name]_picture <picture>
+.[component_name]_image <img>
+
+.[component_name]_header <header>
+.[component_name]_body <div>
+.[component_name]_footer <footer>
+
+.[component_name]_heading <h 1-6>
+.[component_name]_heading_link <a>
+.[component_name]_subheading <a>
+
+.[component_name]_label <span> - contextual info
+.[component_name]_category <span> - contextual info
+.[component_name]_tag <span> - contextual info
+
+.[component_name]_date <time>
+.[component_name]_month <span>
+.[component_name]_day <span>
+.[component_name]_year <span>
+
+.[component_name]_action <a/span> - view/watch/read/open
+
+.[component_name]_description <div>
+.[component_name]_description p <p>
+
+.[component_name]_links
+.[component_name]_link
+
+
+
+.base_list_item_heading() {
+	.font_size(20);
+}
+
+.short_news {
+
+	.news_item {}
+
+	.news_item_heading {
+		.base_list_item_heading();
+		.color_black;
+	}
+}
+
+.long_news {
+
+	.news_item {}
+
+	.news_item_heading {
+		.base_list_item_heading();
+		.color_black;
+		.font_size(30);
+	}
+}
+
+.short_events {
+
+	.events_item {}
+
+	.events_item_heading {
+		.base_list_item_heading();
+		.color_red;
+	}
+}
+
+.small_profile {
+}
+.small_profile_heading {
+	.base_list_item_heading();
+	.color_gray;
+}
