@@ -93,7 +93,7 @@ These are the general guidelines to follow when writing PHP at Fastspot. You may
 ```
 ```
 <?php
-    echo Testing ".$variable["element"];
+    echo "Testing ".$variable["element"];
 ?>
 ```
 
