@@ -120,7 +120,7 @@ Install packages from inside `site` directory
 bower install Roller
 ```
 
-If on Rogue, use a super user and include `--allow-root` on end of command
+If on Shadowcat, use a super user and include `--allow-root` on end of command
 ```
 su
   Password: {password}
