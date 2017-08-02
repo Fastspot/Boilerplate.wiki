@@ -2,9 +2,9 @@
 
 ## Setting up the Dev site
 
-Create a new database (use 'utf-8' encoding) on Rogue
+Create a new database (use 'utf-8' encoding) on Shadowcat
 
-Create a new directory in `httpdocs/clients/` on Rogue
+Create a new directory in `httpdocs/clients/` on Shadowcat
 ```
 mkdir {new-site}
 cd {new-site}
@@ -90,7 +90,7 @@ cd {new-site}
 npm install grunt
 ```
 
-If you're doing this on Rogue for your dev site, user a super user:
+If you're doing this on Shadowcat for your dev site, user a super user:
 ```
 su
   Password: {password}
